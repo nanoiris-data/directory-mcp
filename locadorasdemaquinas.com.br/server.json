@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.locadorasdemaquinas/diretorio",
+  "title": "Locadoras de Máquinas",
+  "description": "Locadoras de máquinas no Brasil: busca por equipamento e cidade, faixas de preço PNCP, observatório.",
+  "version": "1.0.0",
+  "websiteUrl": "https://locadorasdemaquinas.com.brC:/Program Files/Git/agentes",
+  "icons": [
+    {
+      "src": "https://locadorasdemaquinas.com.br/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://locadorasdemaquinas.com.br/mcp"
+    }
+  ]
+}
