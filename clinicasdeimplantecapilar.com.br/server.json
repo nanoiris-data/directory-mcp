@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.clinicasdeimplantecapilar/diretorio",
+  "title": "Clínicas de Implante Capilar",
+  "description": "Clínicas de implante capilar no Brasil: busca por técnica e cidade, faixas de preço, observatório.",
+  "version": "1.0.0",
+  "websiteUrl": "https://clinicasdeimplantecapilar.com.brC:/Program Files/Git/agentes",
+  "icons": [
+    {
+      "src": "https://clinicasdeimplantecapilar.com.br/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://clinicasdeimplantecapilar.com.br/mcp"
+    }
+  ]
+}
